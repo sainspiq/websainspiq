@@ -277,6 +277,22 @@
                                         "@type": "Answer",
                                         "text": "Cukup isi form konsultasi gratis di atas atau hubungi admin via WhatsApp. Tim kami akan menghubungi Anda untuk menentukan jenjang, jadwal, dan tutor Matematika yang paling sesuai."
                                 }
+                        },
+                        {
+                                "@type": "Question",
+                                "name": "Apakah orang tua bisa memantau perkembangan belajar anak?",
+                                "acceptedAnswer": {
+                                        "@type": "Answer",
+                                        "text": "Bisa. Setiap sesi les tercatat di aplikasi Sainspiq — jurnal belajar, absensi tutor, dan laporan perkembangan bulanan bisa dipantau orang tua dari HP."
+                                }
+                        },
+                        {
+                                "@type": "Question",
+                                "name": "Bagaimana cara kerja les privat Sainspiq di Surabaya?",
+                                "acceptedAnswer": {
+                                        "@type": "Answer",
+                                        "text": "Mulai dari konsultasi gratis, kami pilihkan tutor Matematika yang cocok dengan jenjang dan jadwal anak. Tutor datang ke rumah sesuai jadwal, dan setiap sesi tercatat di aplikasi untuk laporan bulanan."
+                                }
                         }
                 ]
         }
@@ -1225,61 +1241,134 @@
                     <p class="text-slate-500 text-sm max-w-xl mx-auto mt-2">Mahasiswa aktif &amp; alumni ITS, UNAIR, dan UNESA, dan lainnya yang telah melalui seleksi ketat.</p>
                 </div>
 
-                <!-- Marquee logos -->
-                <div class="overflow-hidden" style="mask-image:linear-gradient(to right,transparent,black 10%,black 90%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,black 10%,black 90%,transparent);">
-                    <div class="flex gap-4 mb-4" style="animation:marquee-right 28s linear infinite;width:max-content;">
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/ui.webp" alt="UI" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">Univ. Indonesia</p>
+                <!-- Marquee logos (sama persis seperti homepage) -->
+                <div class="mt-10 overflow-hidden" style="mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);">
+
+                    <!-- Baris 1: bergerak ke kanan -->
+                    <div class="flex gap-4 mb-4" style="animation: marquee-right 28s linear infinite; width: max-content;">
+                        <!-- set 1 -->
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/ui.webp" alt="Universitas Indonesia" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Indonesia</p>
+                                <p class="text-[10px] text-slate-400">Depok, Jawa Barat</p>
+                            </div>
                         </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/itb.webp" alt="ITB" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">ITB</p>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/itb.webp" alt="ITB" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Institut Tek. Bandung</p>
+                                <p class="text-[10px] text-slate-400">Bandung, Jawa Barat</p>
+                            </div>
                         </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/ugm.webp" alt="UGM" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">UGM</p>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/ugm.webp" alt="UGM" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Gadjah Mada</p>
+                                <p class="text-[10px] text-slate-400">Yogyakarta</p>
+                            </div>
                         </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/unpad.webp" alt="UNPAD" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">UNPAD</p>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/unpad.webp" alt="UNPAD" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Padjadjaran</p>
+                                <p class="text-[10px] text-slate-400">Bandung, Jawa Barat</p>
+                            </div>
                         </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/its.webp" alt="ITS" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">ITS</p>
+                        <!-- set 2 (duplikat untuk seamless loop) -->
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/ui.webp" alt="Universitas Indonesia" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Indonesia</p>
+                                <p class="text-[10px] text-slate-400">Depok, Jawa Barat</p>
+                            </div>
                         </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/undip.webp" alt="UNDIP" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">UNDIP</p>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/itb.webp" alt="ITB" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Institut Tek. Bandung</p>
+                                <p class="text-[10px] text-slate-400">Bandung, Jawa Barat</p>
+                            </div>
                         </div>
-                        <!-- duplicate -->
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/ui.webp" alt="UI" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">Univ. Indonesia</p>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/ugm.webp" alt="UGM" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Gadjah Mada</p>
+                                <p class="text-[10px] text-slate-400">Yogyakarta</p>
+                            </div>
                         </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/itb.webp" alt="ITB" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">ITB</p>
-                        </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/ugm.webp" alt="UGM" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">UGM</p>
-                        </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/unpad.webp" alt="UNPAD" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">UNPAD</p>
-                        </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/its.webp" alt="ITS" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">ITS</p>
-                        </div>
-                        <div class="bg-white rounded-2xl p-4 shadow-card flex flex-col items-center justify-center gap-2 border border-slate-100 flex-shrink-0" style="width:140px;">
-                            <img src="/assets/logos/undip.webp" alt="UNDIP" class="h-12 object-contain" width="48" height="48" loading="lazy" onerror="this.onerror=null;this.src='/assets/logos/default.webp';" />
-                            <p class="text-xs font-bold text-primary">UNDIP</p>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/unpad.webp" alt="UNPAD" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Padjadjaran</p>
+                                <p class="text-[10px] text-slate-400">Bandung, Jawa Barat</p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
+                    <!-- Baris 2: bergerak ke kiri -->
+                    <div class="flex gap-4" style="animation: marquee-left 28s linear infinite; width: max-content;">
+                        <!-- set 1 -->
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/its.webp" alt="ITS" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Institut Tek. Sepuluh N.</p>
+                                <p class="text-[10px] text-slate-400">Surabaya, Jawa Timur</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/unair.webp" alt="UNAIR" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Airlangga</p>
+                                <p class="text-[10px] text-slate-400">Surabaya, Jawa Timur</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/undip.webp" alt="UNDIP" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Diponegoro</p>
+                                <p class="text-[10px] text-slate-400">Surabaya, Jawa Tengah</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/ub.webp" alt="UB" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Brawijaya</p>
+                                <p class="text-[10px] text-slate-400">Malang, Jawa Timur</p>
+                            </div>
+                        </div>
+                        <!-- set 2 (duplikat untuk seamless loop) -->
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/its.webp" alt="ITS" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Institut Tek. Sepuluh N.</p>
+                                <p class="text-[10px] text-slate-400">Surabaya, Jawa Timur</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/unair.webp" alt="UNAIR" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Airlangga</p>
+                                <p class="text-[10px] text-slate-400">Surabaya, Jawa Timur</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/undip.webp" alt="UNDIP" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Diponegoro</p>
+                                <p class="text-[10px] text-slate-400">Surabaya, Jawa Tengah</p>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-2xl p-5 shadow-card flex flex-col items-center justify-center gap-3 border border-slate-100 flex-shrink-0" style="width:160px;">
+                            <img src="/assets/logos/ub.webp" alt="UB" class="h-14 object-contain" width="56" height="56" loading="lazy" onerror="this.onerror=null; this.src='/assets/logos/default.webp';">
+                            <div class="text-center">
+                                <p class="text-xs font-bold text-primary">Univ. Brawijaya</p>
+                                <p class="text-[10px] text-slate-400">Malang, Jawa Timur</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
                 <style>
                     @keyframes marquee-right {
                         0% {
@@ -1287,6 +1376,14 @@
                         }
                         100% {
                             transform: translateX(-50%);
+                        }
+                    }
+                    @keyframes marquee-left {
+                        0% {
+                            transform: translateX(-50%);
+                        }
+                        100% {
+                            transform: translateX(0);
                         }
                     }
                 </style>
@@ -1696,6 +1793,51 @@
             </div>
         </section>
 
+        <!-- ─── PANTAU BELAJAR (aplikasi Sainspiq) ─── -->
+        <section class="py-12 md:py-20 bg-white border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                    <span class="text-xs font-bold text-secondary tracking-widest uppercase">Pantau dari HP</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mt-2">Perkembangan Anak Terpantau Lewat Aplikasi</h2>
+                    <p class="text-slate-500 mt-3 text-sm md:text-base leading-relaxed">Setiap sesi les Matematika di Surabaya tercatat di aplikasi Sainspiq — bukan sekadar janji, orang tua bisa melihat sendiri.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <div class="reveal reveal-stagger-1 bg-white rounded-2xl p-6 shadow-card border border-slate-100 text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="book-open" class="w-7 h-7 text-secondary"></i>
+                        </div>
+                        <h4 class="font-bold text-primary text-lg">Jurnal Belajar</h4>
+                        <p class="text-sm text-slate-500 mt-1">Materi dan capaian tiap sesi dicatat tutor — orang tua bisa membacanya kapan saja.</p>
+                    </div>
+                    <div class="reveal reveal-stagger-2 bg-white rounded-2xl p-6 shadow-card border border-slate-100 text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="calendar-check" class="w-7 h-7 text-secondary"></i>
+                        </div>
+                        <h4 class="font-bold text-primary text-lg">Absensi Terpantau</h4>
+                        <p class="text-sm text-slate-500 mt-1">Kehadiran tutor tercatat di aplikasi, jadi jadwal les selalu terkontrol.</p>
+                    </div>
+                    <div class="reveal reveal-stagger-3 bg-white rounded-2xl p-6 shadow-card border border-slate-100 text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="file-text" class="w-7 h-7 text-secondary"></i>
+                        </div>
+                        <h4 class="font-bold text-primary text-lg">Laporan Bulanan</h4>
+                        <p class="text-sm text-slate-500 mt-1">Perkembangan belajar anak dirangkum tiap bulan, lengkap dengan rekomendasi tutor.</p>
+                    </div>
+                    <div class="reveal reveal-stagger-4 bg-white rounded-2xl p-6 shadow-card border border-slate-100 text-center">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="refresh-cw" class="w-7 h-7 text-secondary"></i>
+                        </div>
+                        <h4 class="font-bold text-primary text-lg">Request Fleksibel</h4>
+                        <p class="text-sm text-slate-500 mt-1">Minta ganti jadwal atau ganti tutor langsung dari aplikasi, tanpa ribet.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
         <!-- ─── CAKUPAN WILAYAH ─── -->
         <section id="cakupan-wilayah" class="py-12 md:py-20 bg-white">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1763,6 +1905,37 @@
                     les privat Matematika Rungkut, les privat Matematika Sukolilo, les privat Matematika Wonokromo, les privat Matematika Gubeng, les privat Matematika Tandes, les privat Matematika Lakarsantri, dan seluruh wilayah lainnya di Surabaya — tutor datang ke rumah atau belajar online via Zoom.
                 </p>
 
+            </div>
+        </section>
+
+        <!-- ─── CARA MEMULAI ─── -->
+        <section class="py-12 md:py-20 bg-slate-50 border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+                    <span class="text-xs font-bold text-secondary tracking-widest uppercase">Cara Memulai</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mt-2">Mulai Les dalam 3 Langkah Mudah</h2>
+                </div>
+
+                <div class="grid sm:grid-cols-3 gap-6">
+
+                    <div class="reveal reveal-stagger-1 bg-white rounded-2xl p-6 shadow-card border border-slate-100 text-center">
+                        <div class="w-10 h-10 rounded-full bg-secondary text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">1</div>
+                        <h4 class="font-bold text-primary text-lg">Konsultasi Gratis</h4>
+                        <p class="text-sm text-slate-500 mt-1">Isi form di bawah atau chat WhatsApp. Ceritakan jenjang, mata pelajaran, dan target belajar anak.</p>
+                    </div>
+                    <div class="reveal reveal-stagger-2 bg-white rounded-2xl p-6 shadow-card border border-slate-100 text-center">
+                        <div class="w-10 h-10 rounded-full bg-secondary text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">2</div>
+                        <h4 class="font-bold text-primary text-lg">Dipasangkan Tutor</h4>
+                        <p class="text-sm text-slate-500 mt-1">Kami pilihkan tutor Matematika terbaik di Surabaya yang cocok dengan jadwal dan gaya belajar anak.</p>
+                    </div>
+                    <div class="reveal reveal-stagger-3 bg-white rounded-2xl p-6 shadow-card border border-slate-100 text-center">
+                        <div class="w-10 h-10 rounded-full bg-secondary text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">3</div>
+                        <h4 class="font-bold text-primary text-lg">Mulai Les + Laporan</h4>
+                        <p class="text-sm text-slate-500 mt-1">Tutor datang ke rumah sesuai jadwal. Tiap sesi tercatat di aplikasi dan dirangkum dalam laporan bulanan.</p>
+                    </div>
+
+                </div>
             </div>
         </section>
 
@@ -1926,6 +2099,22 @@
                             <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-secondary shrink-0"></i>
                         </button>
                         <div class="faq-content"><div class="faq-content-inner">Cukup isi form konsultasi gratis di atas atau hubungi admin via WhatsApp. Tim kami akan menghubungi Anda untuk menentukan jenjang, jadwal, dan tutor Matematika yang paling sesuai.</div></div>
+                    </div>
+
+                    <div class="faq-item reveal reveal-stagger-3">
+                        <button type="button" class="faq-toggle">
+                            <span>Apakah orang tua bisa memantau perkembangan belajar anak?</span>
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-secondary shrink-0"></i>
+                        </button>
+                        <div class="faq-content"><div class="faq-content-inner">Bisa. Setiap sesi les tercatat di aplikasi Sainspiq — jurnal belajar, absensi tutor, dan laporan perkembangan bulanan bisa dipantau orang tua dari HP.</div></div>
+                    </div>
+
+                    <div class="faq-item reveal reveal-stagger-4">
+                        <button type="button" class="faq-toggle">
+                            <span>Bagaimana cara kerja les privat Sainspiq di Surabaya?</span>
+                            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-secondary shrink-0"></i>
+                        </button>
+                        <div class="faq-content"><div class="faq-content-inner">Mulai dari konsultasi gratis, kami pilihkan tutor Matematika yang cocok dengan jenjang dan jadwal anak. Tutor datang ke rumah sesuai jadwal, dan setiap sesi tercatat di aplikasi untuk laporan bulanan.</div></div>
                     </div>
 
                                 </div>
