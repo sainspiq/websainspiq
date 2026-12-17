@@ -1,0 +1,45 @@
+# Sainspiq — Les Privat Guru Datang ke Rumah & Online
+
+> Sainspiq (SainsPiq Prima Edukasi) adalah layanan les privat dengan dua cara belajar: guru datang ke rumah siswa, dan les privat online via Zoom. Jenjang yang dilayani PAUD/TK, SD, SMP, SMA, dan persiapan UTBK. Programnya meliputi calistung, mengaji, matematika, bahasa Inggris, IPA, dan mata pelajaran lain. Perkembangan anak terpantau lewat aplikasi Sainspiq: jurnal belajar tiap sesi, absensi, dan laporan untuk orang tua.
+
+## Halaman utama
+
+- [Beranda Sainspiq](https://www.sainspiq.com/): gambaran layanan les privat guru datang ke rumah dan online via Zoom.
+- [Tentang Kami](https://www.sainspiq.com/tentang-kami): profil Sainspiq.
+- [Program Les Privat](https://www.sainspiq.com/program): daftar program per jenjang.
+- [Les Privat PAUD/TK](https://www.sainspiq.com/program/les-privat-paud-tk): program untuk anak usia dini.
+- [Les Privat SD](https://www.sainspiq.com/program/les-privat-sd): program sekolah dasar.
+- [Les Privat SMP](https://www.sainspiq.com/program/les-privat-smp): program sekolah menengah pertama.
+- [Les Privat SMA](https://www.sainspiq.com/program/les-privat-sma): program sekolah menengah atas.
+- [Persiapan UTBK-SNBT](https://www.sainspiq.com/program/persiapan-utbk-snbt): persiapan masuk perguruan tinggi.
+- [Les Privat PAUD, TK & SD](https://www.sainspiq.com/les-privat-paud-tk-sd): pendampingan belajar anak usia dini dan SD.
+- [Les Privat Calistung & Mengaji](https://www.sainspiq.com/les-privat-calistung-mengaji): belajar membaca, menulis, berhitung, dan mengaji.
+- [Pendaftaran Siswa](https://www.sainspiq.com/pendaftaran-siswa): cara mendaftar les privat di Sainspiq.
+- [Kontak](https://www.sainspiq.com/kontak): menghubungi tim Sainspiq.
+
+## Area layanan
+
+- [Area Layanan](https://www.sainspiq.com/area-layanan): kota dan wilayah yang dilayani guru datang ke rumah.
+- [Les Privat Purwokerto](https://www.sainspiq.com/area-layanan/les-privat-purwokerto): les privat guru datang ke rumah di Purwokerto.
+- [Les Privat Semarang](https://www.sainspiq.com/area-layanan/les-privat-semarang): les privat guru datang ke rumah di Semarang.
+- [Les Privat Surabaya](https://www.sainspiq.com/area-layanan/les-privat-surabaya): les privat guru datang ke rumah di Surabaya.
+- [Les Privat Jakarta Selatan](https://www.sainspiq.com/area-layanan/les-privat-jakarta-selatan): les privat guru datang ke rumah di Jakarta Selatan.
+- [Les Privat Jakarta Timur](https://www.sainspiq.com/area-layanan/les-privat-jakarta-timur): les privat guru datang ke rumah di Jakarta Timur.
+- [Les Privat Matematika Surabaya](https://www.sainspiq.com/area-layanan/les-privat-matematika-surabaya): program matematika di Surabaya.
+- [Les Privat Matematika Semarang](https://www.sainspiq.com/area-layanan/les-privat-matematika-semarang): program matematika di Semarang.
+- [Les Privat Matematika Bandung](https://www.sainspiq.com/area-layanan/les-privat-matematika-bandung): program matematika di Bandung.
+- [Les Privat Matematika Malang](https://www.sainspiq.com/area-layanan/les-privat-matematika-malang): program matematika di Malang.
+- [Les Privat Matematika Depok](https://www.sainspiq.com/area-layanan/les-privat-matematika-depok): program matematika di Depok.
+- [Les Privat Bahasa Inggris Surabaya](https://www.sainspiq.com/area-layanan/les-privat-bahasa-inggris-surabaya): program bahasa Inggris di Surabaya.
+- [Les Privat Bahasa Inggris Semarang](https://www.sainspiq.com/area-layanan/les-privat-bahasa-inggris-semarang): program bahasa Inggris di Semarang.
+- [Les Privat Bahasa Inggris Bandung](https://www.sainspiq.com/area-layanan/les-privat-bahasa-inggris-bandung): program bahasa Inggris di Bandung.
+
+## Artikel
+
+- [Blog Sainspiq](https://www.sainspiq.com/blog): artikel panduan belajar untuk orang tua, dari calistung sampai persiapan UTBK.
+- [Panduan Lengkap Memulai Les Privat](https://www.sainspiq.com/blog/panduan-lengkap-memulai-les-privat): langkah memulai les privat untuk anak.
+- [Les Privat Online vs Guru Datang ke Rumah](https://www.sainspiq.com/blog/les-privat-online-vs-guru-datang-ke-rumah): perbandingan dua cara belajar di Sainspiq.
+- [Cara Memilih Guru Les Privat](https://www.sainspiq.com/blog/cara-memilih-guru-les-privat): hal yang perlu diperhatikan orang tua.
+- [Cara Menilai Kemajuan Les Anak Tiap Bulan](https://www.sainspiq.com/blog/cara-menilai-kemajuan-les-anak-tiap-bulan): membaca perkembangan belajar anak.
+- [Anak SMP Sulit Memahami Perbandingan Senilai dan Berbalik Nilai](https://www.sainspiq.com/blog/cara-memahami-perbandingan-senilai-dan-berbalik-nilai): contoh sehari-hari untuk materi matematika SMP.
+- [Anak Takut Presentasi di Depan Kelas](https://www.sainspiq.com/blog/cara-melatih-anak-berani-presentasi-di-depan-kelas): melatih keberanian dan kemampuan berbicara anak.
